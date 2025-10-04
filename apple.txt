@@ -1,0 +1,18 @@
+# Apple advertising & tracking
+api-adservices.apple.com
+iad.apple.com
+iadsdk.apple.com
+
+# Analytics & metrics
+metrics.apple.com
+metrics.icloud.com
+metrics.mzstatic.com
+securemetrics.apple.com
+books-analytics-events.apple.com
+notes-analytics-events.apple.com
+weather-analytics-events.apple.com
+
+# Crash / feedback
+feedbackws.icloud.com
+acfeedbackws.icloud.com
+crashlytics.icloud.com
